@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Document Scanner Pro",
+  "description": "Professional-grade document scanning app with edge detection, OCR, and multi-page PDF support. Features a vibrant, modern UI with glassmorphism aesthetics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
